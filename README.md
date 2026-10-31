@@ -20,7 +20,7 @@ This repository contains the data accompanying our paper:
 Where we explain the development of an integrated, detailed semantic 3D city model of Hamburg, Germany, that includes high-definition street network data, including lane information and traffic light positions for approximately 750 road intersections. 
 It includes road surface conditions and lane counts for all streets as semantic information, as well as precise building data to allow for detailed modeling, including future applications like line-of-sight occlusion mapping for pedestrian safety and traffic flow management around critical intersections.
 
-The citygml-file  can be found [here](https://cloud.hcu-hamburg.de/nextcloud/s/GE3jM7jrpcsGkK2).
+The CityGML file  can be found [here](https://cloud.hcu-hamburg.de/nextcloud/s/GE3jM7jrpcsGkK2).
 
 
 
@@ -28,7 +28,16 @@ The citygml-file  can be found [here](https://cloud.hcu-hamburg.de/nextcloud/s/G
 
 | Resource | Information | Publisher |
 |:-    | :-     |:-     |
-| [Feinkartierung Straße Hamburg](https://suche.transparenz.hamburg.de/dataset/feinkartierung-strasse-hamburg23) | • Street polygons and their usage  <br> • Material of the Streetpolygons | Behörde für Verkehr und Mobilitätswende (BVM) |
+| [Feinkartierung Straße Hamburg](https://suche.transparenz.hamburg.de/dataset/feinkartierung-strasse-hamburg23) | • Street geometries, their usage and material <br> • CityFurniture objects including: lamp, boulder, traffic light, bollard, post, barrier, planter, bench, bike rack, public art, sculpture, table, fountain, pedestrian wayfinding system   | Authority for Traffic and Mobility Transition |
+|[Verkehrszeichen Hamburg](https://suche.transparenz.hamburg.de/dataset/verkehrszeichen-hamburg)|• traffic signs|Authority for Traffic and Mobility Transition|
+|[Traffic Lights Data Hamburg](https://suche.transparenz.hamburg.de/dataset/traffic-lights-data-hamburg6)|• detailed intersection information|State Agency for Roads, Bridges and Waterways|
+|[Elektro Ladestandorte Hamburg](https://suche.transparenz.hamburg.de/dataset/elektro-ladestandorte-hamburg29)|• EV charging stations|Authority for Traffic and Mobility Transition|
+|[3D-Gebäudemodell LoD3.0-HH Hamburg](https://suche.transparenz.hamburg.de/dataset/3d-gebaeudemodell-lod3-0-hh-hamburg9)|• Building models|State Office for Geoinformation and Surveying|
+|[Straßendeckschichttypen nach RLS-19 in Hamburg](https://suche.transparenz.hamburg.de/dataset/strassendeckschichttypen-nach-rls-19-in-hamburg12)|• Additional material information for the streets|Authority for Traffic and Mobility Transition|
+|[Brücken und sonstige Ingenieurbauwerke Hamburg](https://suche.transparenz.hamburg.de/dataset/bruecken-und-sonstige-ingenieurbauwerke-hamburg15)|• Bridge geometries|State Agency for Roads, Bridges and Waterways|
+|[Haltverbote Hamburg](https://suche.transparenz.hamburg.de/dataset/haltverbote-hamburg)|• No parking zones|Authority for Traffic and Mobility Transition|
+|[Digitales Höhenmodell Hamburg - bDOM](https://suche.transparenz.hamburg.de/dataset/digitales-hoehenmodell-hamburg-bdom8)|• Digital surface model (DSM)|State Office for Geoinformation and Surveying|
+|[Geländemodelle Hamburg - DGM](https://suche.transparenz.hamburg.de/dataset/gelaendemodelle-hamburg-dgm2)|• Digital terrain model (DTM)|State Office for Geoinformation and Surveying|
 
 
 ## References
