@@ -67,14 +67,14 @@ series = {SpatialConnect '26}
 ### <u> Previous Work </u>
 
 [pykci: A Compact Urban Knowledge Graph for Semantic and Spatial Queries using LLMs](https://arxiv.org/pdf/2607.01605) </br>
-[**Lukas Arzoumanidis**](https://scholar.google.com/citations?user=cbWaN7MAAAAJ&hl=en),
 [**Huynh Duc An Son Nguyen**](https://scholar.google.com/citations?user=I-e9EhoAAAAJ&hl=de),
+[**Lukas Arzoumanidis**](https://scholar.google.com/citations?user=cbWaN7MAAAAJ&hl=en),
 [**Youness Dehbi**](https://www.hcu-hamburg.de/en/youness-dehbi)
 
 
 [AuthentiCity: A Multi-Source Provenance-Aware Knowledge Graph and Benchmark for 3D City Models](https://arxiv.org/pdf/2607.25243) </br>
-[**Lukas Arzoumanidis**](https://scholar.google.com/citations?user=cbWaN7MAAAAJ&hl=en),
 [**Huynh Duc An Son Nguyen**](https://scholar.google.com/citations?user=I-e9EhoAAAAJ&hl=de),
+[**Lukas Arzoumanidis**](https://scholar.google.com/citations?user=cbWaN7MAAAAJ&hl=en),
 [**Youness Dehbi**](https://www.hcu-hamburg.de/en/youness-dehbi)
 
 
