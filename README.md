@@ -26,7 +26,7 @@ The CityGML file  can be found [here](https://cloud.hcu-hamburg.de/nextcloud/s/G
 
 ## Resources
 
-| Resource | Information | Publisher |
+| Resource | Semantics | Publisher |
 |:-    | :-     |:-     |
 | [Feinkartierung Straße Hamburg](https://suche.transparenz.hamburg.de/dataset/feinkartierung-strasse-hamburg23) | • Street geometries, their usage and material <br> • CityFurniture objects including: lamp, boulder, traffic light, bollard, post, barrier, planter, bench, bike rack, public art, sculpture, table, fountain, pedestrian wayfinding system   | Authority for Traffic and Mobility Transition |
 |[Verkehrszeichen Hamburg](https://suche.transparenz.hamburg.de/dataset/verkehrszeichen-hamburg)|• traffic signs|Authority for Traffic and Mobility Transition|
