@@ -64,7 +64,7 @@ series = {SpatialConnect '26}
 </code></pre>
 
 
-### <u> Previous Work </u>
+### <u> Related Work </u>
 
 [pykci: A Compact Urban Knowledge Graph for Semantic and Spatial Queries using LLMs](https://arxiv.org/pdf/2607.01605) </br>
 [**Huynh Duc An Son Nguyen**](https://scholar.google.com/citations?user=I-e9EhoAAAAJ&hl=de),
