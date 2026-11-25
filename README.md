@@ -10,7 +10,7 @@
 
 This repository contains the data accompanying our paper:
 
-[Enriching Semantic 3D City Models with Traffic and Street Network Data for Urban Digital Twins]() </br>
+[Enriching Semantic 3D City Models with Traffic and Street Network Data for Urban Digital Twins](https://dl.acm.org/doi/10.1145/3849741.3856140) </br>
 [**Lukas Arzoumanidis**](https://scholar.google.com/citations?user=cbWaN7MAAAAJ&hl=en),
 [**Nicole R. Schneider**](https://scholar.google.com/citations?user=SbibPK4AAAAJ&hl=de),
 **Lena Hildebrandt**,
