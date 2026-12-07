@@ -20,7 +20,7 @@ This repository contains the data accompanying our paper:
 Where we explain the development of an integrated, detailed semantic 3D city model of Hamburg, Germany, that includes high-definition street network data, including lane information and traffic light positions for approximately 750 road intersections. 
 It includes road surface conditions and lane counts for all streets as semantic information, as well as precise building data to allow for detailed modeling, including future applications like line-of-sight occlusion mapping for pedestrian safety and traffic flow management around critical intersections.
 
-The CityGML file  can be found [here](https://cloud.hcu-hamburg.de/nextcloud/s/GE3jM7jrpcsGkK2).
+The CityGML file  can be found [here](https://zenodo.org/records/24947799).
 
 
 
